@@ -174,7 +174,6 @@ Projects that are no longer actively maintained live in the [Dormant Projects](.
 ### Documentation
 
 - [Midnight Docs](https://docs.midnight.network/) - Official documentation
-- [Developer Academy](https://academy.midnight.network/) - Build data protection apps with midnight
 - [Dev Diaries](https://docs.midnight.network/blog) - Technical blog posts and development insights
 - [Kachina Paper](https://docs.midnight.network/learn/understanding-midnights-technology/kachina) - Privacy model paper
 - [Tokenomics Paper](https://45047878.fs1.hubspotusercontent-na1.net/hubfs/45047878/Midnight-Tokenomics-And-Incentives-Whitepaper.pdf) - NIGHT/DUST economics
