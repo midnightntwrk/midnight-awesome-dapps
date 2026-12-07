@@ -41,15 +41,13 @@
 
 _Official dApps and tools maintained by the Midnight team (for education + onboarding)_
 
-- [Example Counter](https://github.com/midnightntwrk/example-counter) - Simple increment/decrement app demonstrating state management
-- [Hello World Compact](https://github.com/Olanetsoft/hello-world-compact) - Minimal Hello World smart contract for Midnight. Deploy to Preprod and store/read messages on-chain
+- [Example Hello World](https://github.com/midnightntwrk/example-hello-world) - Starter repository for the docs Hello world tutorial, where you write a minimal Compact smart contract, compile it, and deploy it to a local devnet. - [Tutorial](https://docs.midnight.network/getting-started/hello-world)
 - [Example Bboard](https://github.com/midnightntwrk/example-bboard) - Bulletin board with multi-user interactions and privacy patterns
 - [Example ZK Loan](https://github.com/midnightntwrk/example-zkloan) - ZK-powered loan contract demonstrating private state management
 - [Midnight Kitties](https://github.com/midnightntwrk/example-kitties) - A full stack dApp using the NFT smart contract library to deploy Crypto Kitties on Midnight network
 - [Midnight Local Dev](https://github.com/midnightntwrk/midnight-local-dev) -  
 Local development environment for building and testing Midnight  
 smart contracts without connecting to Preprod
-- [Create Midnight App](https://github.com/midnightntwrk/create-mn-app) - CLI tool for scaffolding Midnight smart contracts with automated generation, enhanced data types, a pre-generated wallet, and a full contract-deploy pipeline, available on [npm](https://www.npmjs.com/package/create-midnight-app)
 
 ## Smart Contract Primitives
 
@@ -92,8 +90,10 @@ _Tools that help other devs build, test, deploy, or index_
 - [Night Check](https://github.com/CjDabrow/night-check) - Reviews Compact contracts and SDK code for Midnight-specific privacy and security issues, and certifies a review on-chain with a privacy-preserving Compact contract. - [Website](https://midnight.gridservices.xyz)
 - [Nightforge](https://github.com/cadalt0/NIGHTFORGE) - CLI development toolkit for building, deploying, and managing Midnight smart contracts with project scaffolding, compilation, and proof server orchestration
 - [NightGate](https://github.com/ODATANO/NIGHTGATE) - Self contained Midnight Indexer packaged as an SAP CAP plugin normalizes chain data into CAP entities, and exposes it through OData V4 Services.
+- [Nightwatch](https://github.com/Kshot3000/Cardano-Midnight-Qwen-Builder/tree/main/apps/nightwatch) - Midnight mainnet health dashboard that charts transaction activity and a transparent 0-100 health score from the NightForge explorer API. - [Live site](https://kshot3000.github.io/Cardano-Midnight-Qwen-Builder/apps/nightwatch/)
 - [Nite ZK Profiler](https://github.com/nite-framework/nite-zk-profiler) - CLI that reports Compact circuit proving cost (rows and k) without generating proving keys, and can fail CI when a circuit exceeds a maxK budget. - [npm](https://www.npmjs.com/package/@nite-framework/nite-zk-profiler)
 - [Pelagos SDK](https://github.com/0xAtelerix/sdk) - Go SDK for building appchains with native Midnight, EVM, and non-EVM integration
+- [Sig Network Midnight Integration](https://github.com/sig-net/midnight-integration) - Compact module, singleton contract, and TypeScript SDK that let Midnight contracts drive transactions on other chains through MPC signatures and verify execution attestations in-circuit. - [npm](https://www.npmjs.com/package/@sig-net/midnight)
 - [🔹 VIA Network](https://github.com/VIA-Labs-Tech/cct-demo) - Reference frontend for USDM transfers between Cardano Preprod and Midnight Preview, using the VIA Labs bridge package. - [Docs](https://developer.vialabs.tech/docs/examples/midnight/overview/) - [npm](https://www.npmjs.com/package/@via-labs-tech/usdm-bridge)
 
 ## Finance & DeFi
@@ -103,15 +103,19 @@ _Tools that help other devs build, test, deploy, or index_
 - [DarkPool DEX](https://github.com/Yash11778/Midnight-) - Compact constant-product AMM demo on Midnight that proves swap math with zero-knowledge circuits. - [Demo](https://midnight-inky.vercel.app)
 - [dMarket](https://github.com/bochaco/dmarket) - A decentralized e-commerce marketplace that utilizes a three-party escrow system on the Midnight Network, incorporating asymmetric encryption and zero-knowledge proofs (zk-proofs) to ensure robust user privacy and security
 - [Hydra Stake](https://github.com/statera-protocol/hydra-stake-protocol) - Hydra Stake Protocol is a privacy-preserving liquid staking solution. It allows users to stake their assets while maintaining liquidity through liquid staking tokens (LST), enabling participation in DeFi while earning staking rewards
+- [Incoterms Escrow](https://github.com/ekacin/UBLP/tree/main/modules/incoterms-escrow) - Privacy-preserving escrow for international trade deals, supporting all 11 Incoterms 2020 rules with shielded fund custody and independent milestone attestation.
 - [Midnight Private Auction](https://github.com/pplmaverick/midnight-private-auction) - Sealed-bid auction on Midnight using Compact private state so bid amounts stay private until reveal. - [Demo](https://midnight-private-auction.vercel.app)
 - [MidPilot](https://github.com/ANPAN27/MidPilot) - AI spending assistant for Midnight that plans transfers with local policy checks and MCP wallet integration. - [Demo](https://midpilot.vercel.app)
+- [MintKey](https://github.com/ErickRomeroDev/embedded-wallet-shielded-token) - Passkey-owned shielded token mint on Midnight, with a browser-embedded wallet derived from a WebAuthn passkey and mint and burn gated by a ZK owner-commitment proof.
 - [Noctis](https://github.com/NoctisZone/Noctis) - Token launchpad with a private Midnight buying phase: amounts stay hidden until reveal, when the contract checks the per-wallet cap. - [Site](https://noctis.zone)
 - [Pintent](https://github.com/0xAtelerix/pintent) - Cross-chain bridge from Midnight to EVM and non-EVM chains using an intent-based solver model
 - [Privoice](https://github.com/tomiin/privoice) - Invoice registry on Midnight that stores a commitment on-chain and records issue, acknowledgement, and settlement without putting amount or counterparty on the ledger.
 - [Selective-Disclosure USDM Invoice Relay](https://github.com/pawsitivegames/midnight-usdm-invoice-relay) - USDM invoice payment application using a Compact contract with public expiry and counterparty-secret checks on Midnight.
 - [Selkie](https://github.com/DpacJones/selkie-usdm-escrow) - Escrow that holds USDM in contract state and releases it to whoever proves knowledge of a secret, with no identity check in the claim path.
+- [Sig Network ERC20 Vault](https://github.com/sig-net/midnight-examples) - Night Mode for other blockchains: example Midnight contracts that act on foreign chains through MPC-signed transactions and in-circuit attestation checks, starting with an ERC20 vault that holds, swaps (Uniswap) and lends (Aave) tokens on an EVM chain. - [npm](https://www.npmjs.com/package/@sig-net/midnight-examples-erc20-vault-contract)
 - [SilentBid](https://github.com/efekrbas/midnight-sealed-bid-marketplace) - A zero-knowledge sealed-bid marketplace where bids stay private until settlement.
 - [SilentLedger](https://github.com/bytewizard42i/SilentLedger) - A privacy-preserving verified orderbook dApp
+- [Tally](https://github.com/Preciousbas/tally) - Two-party private loan desk on Midnight: loan amounts and due dates stay off the public ledger, and a party to a settled loan can prove repaid standing with a yes or no check. - [Demo](https://www.tallylend.site)
 
 ## Identity & Privacy
 
@@ -125,10 +129,12 @@ _Privacy-preserving identity, credentials, and proof of personhood_
 - [AutoDiscovery](https://github.com/SpyCrypto/AutoDiscovery) - Privacy-preserving legal discovery automation with jurisdiction-aware compliance, ZK proofs, and dual-ledger architecture
 - [DPO2U Midnight](https://github.com/fredericosanntana/dpo2u-midnight) - Autonomous LGPD/GDPR compliance protocol with ZK-attested privacy scores. AI agents audit data protection practices off-chain and record immutable attestations on Midnight via four Compact smart contracts (ComplianceRegistry, AgentRegistry, FeeDistributor, Treasury)
 - [Kredz](https://github.com/kredz-labs/kredz/tree/main/kredz-midnight) - Privacy-preserving credit identity protocol using ZK witnesses, score commitment hashing, and selective disclosure on the Midnight Network.
+- [Lantern](https://github.com/OoJae/lantern) - Social recovery for a Midnight identity secret: guardians kept as salted commitments in a Merkle tree approve a new device with zero-knowledge proofs, a veto card that no guardian holds can cancel within 72 hours, and the circuit checks that the rebuilt secret opens the original commitment. - [Demo](https://lantern-midnight.vercel.app/demo)
 - [Midnight Authenticator](https://github.com/subc0der/midnight-authenticator) - Zero-knowledge TOTP authenticator that proves code validity without revealing secrets
 - [Midnight Cloak](https://github.com/subc0der/midnight-cloak) - Zero-knowledge identity verification SDK enabling dApps to verify user attributes (age, credentials) without exposing personal data
 - [Midnight-ZK-Judge](https://github.com/efekrbas/Midnight-ZK-Judge) - Privacy-preserving decision circuit that evaluates private inputs against a public threshold on Midnight. - [Demo](https://midnight-zk-judge.vercel.app)
 - [Nightroom](https://github.com/Gutopro/nightroom) - Privacy-preserving room rental protocol using zero-knowledge proofs to verify owner and guest identity without exposing sensitive data on-chain.
+- [Proof of Inner Growth](https://github.com/mark1971-creator/proof-of-inner-growth) - Prove you met a course's practice goal for inner development with a zero-knowledge proof over platform-signed counts, without revealing your entries, your counts, or which enrolled student you are. - [Video](https://youtu.be/9BSL5_c2Ld4)
 - [Proof-of-Age Gate](https://github.com/tomiin/midnight-proof-of-age) - Prove you meet a minimum age without revealing your birth year; ZK selective disclosure in Compact, with a React frontend wired to the 1AM wallet
 - [Quote of the Day](https://github.com/oluwatobiss/quote-otd) - Prove your authorization to publish without revealing your private creator identity.
 - [SentinelDID](https://github.com/bytewizard42i/SentinelDID-poc) - ZK identity and access prototype with selective attributes
