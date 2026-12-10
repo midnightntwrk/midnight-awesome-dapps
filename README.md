@@ -94,6 +94,7 @@ _Tools that help other devs build, test, deploy, or index_
 - [Nite ZK Profiler](https://github.com/nite-framework/nite-zk-profiler) - CLI that reports Compact circuit proving cost (rows and k) without generating proving keys, and can fail CI when a circuit exceeds a maxK budget. - [npm](https://www.npmjs.com/package/@nite-framework/nite-zk-profiler)
 - [Pelagos SDK](https://github.com/0xAtelerix/sdk) - Go SDK for building appchains with native Midnight, EVM, and non-EVM integration
 - [Sig Network Midnight Integration](https://github.com/sig-net/midnight-integration) - Compact module, singleton contract, and TypeScript SDK that let Midnight contracts drive transactions on other chains through MPC signatures and verify execution attestations in-circuit. - [npm](https://www.npmjs.com/package/@sig-net/midnight)
+- [🔹 VIA Network](https://github.com/VIA-Labs-Tech/cct-demo) - Reference frontend for USDM transfers between Cardano Preprod and Midnight Preview, using the VIA Labs bridge package. - [Docs](https://developer.vialabs.tech/docs/examples/midnight/overview/) - [npm](https://www.npmjs.com/package/@via-labs-tech/usdm-bridge)
 
 ## Finance & DeFi
 
