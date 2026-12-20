@@ -41,7 +41,7 @@
 
 _Official dApps and tools maintained by the Midnight team (for education + onboarding)_
 
-- [Example Hello World](https://github.com/midnightntwrk/example-hello-world) - Starter repository for the docs Hello world tutorial, where you write a minimal Compact smart contract, compile it, and deploy it to a local devnet. - [Tutorial](https://docs.midnight.network/getting-started/hello-world)
+- [Example Hello World](https://github.com/midnightntwrk/midnight-examples/tree/main/examples/hello-world) - A minimal Compact smart contract with tests and a browser UI, in the midnight-examples monorepo. - [Tutorial](https://docs.midnight.network/getting-started/hello-world)
 - [Example Bboard](https://github.com/midnightntwrk/example-bboard) - Bulletin board with multi-user interactions and privacy patterns
 - [Example ZK Loan](https://github.com/midnightntwrk/example-zkloan) - ZK-powered loan contract demonstrating private state management
 - [Midnight Kitties](https://github.com/midnightntwrk/example-kitties) - A full stack dApp using the NFT smart contract library to deploy Crypto Kitties on Midnight network
