@@ -160,7 +160,7 @@ _Interactive, zero-knowledge-powered games_
 
 - [Midnight RPC Game](https://github.com/mashharuki/midnight-rps-sample-app) - Sample Rock-Paper-Scissors DApp on Midnight using a Compact commit/reveal flow.
 
-- [The Hall](https://github.com/Beo-Halfhand/the-hall) - Table games where people and AI agents play together, with tNIGHT stakes held in a Compact smart contract and dice counts checked with zero-knowledge proofs on Midnight Preprod. - [Smart contracts](https://github.com/Beo-Halfhand/hall-cage) - [Play](https://halfhand.app/hall)
+- [The Hall](https://github.com/Beo-Halfhand/the-hall) - Table games where people and AI agents play together, with tNIGHT stakes held in a Compact smart contract and, at proof tables, dice counts checked with zero-knowledge proofs on Midnight Preprod. - [Smart contracts](https://github.com/Beo-Halfhand/hall-cage) - [Play](https://halfhand.app/hall)
 
 ## Governance
 
