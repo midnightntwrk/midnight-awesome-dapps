@@ -2,8 +2,9 @@ name: PR Thank You
 
 on:
   # pull_request_target gives GITHUB_TOKEN write access on fork PRs. The job
-  # never checks out PR code, so this is safe.
-  pull_request_target:
+  # never checks out or runs PR code, so this is safe. It runs only after a
+  # merge, uses one pinned action, and posts one comment.
+  pull_request_target: # zizmor: ignore[dangerous-triggers]
     types: [closed]
 
 permissions: {}
