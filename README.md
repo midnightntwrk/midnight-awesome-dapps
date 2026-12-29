@@ -69,6 +69,7 @@ _Tools that help other devs build, test, deploy, or index_
 
 - 🧰 [midnight-wallet-cli](https://github.com/nel349/midnight-wallet-cli-hub) - Standalone terminal wallet for Midnight with multi-wallet management, DApp connector server (`mn serve`), local network management, and MCP server for AI agents - [npm](https://www.npmjs.com/package/midnight-wallet-cli) - [Connector](https://www.npmjs.com/package/midnight-wallet-connector)
 - [midnight-wallet-kit](https://www.npmjs.com/package/midnight-wallet-kit) - Lightweight toolkit for seamless wallet integration in Midnight dApps
+- [Compact Lab MCP](https://github.com/Ennyw/compact-lab-mcp) - MCP server and CLI for the Midnight Compact build loop: compiles contracts, returns structured diagnostics, measures per-circuit k and rows, verifies compiled artifacts, enforces cost budgets, and probes devnet health. - [npm](https://www.npmjs.com/package/compact-lab-mcp)
 - [Compact LSP](https://github.com/1NickPappas/compact-lsp) - Language Server Protocol for Compact smart contracts with diagnostics, completion, hover, go-to-definition, references, rename, and formatting.
 - [Compact Playground](https://github.com/Olanetsoft/compact-playground) - Browser-based Compact smart contract compiler, built as a companion to Learn Compact
 - [compact.vim](https://github.com/1NickPappas/compact.vim) - Vim and Neovim plugin for the Compact language with syntax highlighting, Tree-sitter support, filetype detection, smart indentation, and compiler quickfix integration.
